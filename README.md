@@ -1,7 +1,7 @@
 # DiffELM site
 
 The public pages of DiffELM, served by GitHub Pages from this `gh-pages`
-branch at <https://a85tract.github.io/DiffELM/>. The code lives on `main`.
+branch at <https://a85tract.github.io/diffELM/>. The code lives on `main`.
 
 No build step. `index.html` is ELM at Blodgett, styled by
 `assets/css/site.css`, the same look as the SciRecast site
